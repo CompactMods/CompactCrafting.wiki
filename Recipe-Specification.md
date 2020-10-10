@@ -18,7 +18,7 @@ The following page goes over the specifications for creating a new recipe for Mi
 Versions are required, in integer format. The current spec calls for version `1`.
 
 ## Layers
-This property is an array of layer definitions. See [the layer specs page](Recipe-Layer-Specifications) for more information on how to define layers.
+This property is an array of layer definitions. See [the layer specs page](Recipe-Layer-Specification) for more information on how to define layers.
 
 Example layer definition, using the [filled](Filled-Layer-Specification) layer type:
 ```jsonc
