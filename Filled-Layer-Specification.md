@@ -2,7 +2,7 @@ The filled layer spec is a fluid layer type; it takes a single component and spe
 
 ```jsonc
 {
-    "type": "filled",
+    "type": "compactcrafting:filled",
     "component": "C"
 }
 ```
