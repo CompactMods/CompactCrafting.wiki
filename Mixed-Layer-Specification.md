@@ -2,7 +2,7 @@ The mixed layer type allows for full control over every space in the layer. You 
 
 ```jsonc
 {
-    "type": "mixed",
+    "type": "compactcrafting:mixed",
     "pattern": [
         ["C", "C", "C", "C", "C"],
         ["C", "-", "-", "-", "C"],
