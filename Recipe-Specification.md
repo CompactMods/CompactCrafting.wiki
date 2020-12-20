@@ -2,14 +2,11 @@ The following page goes over the specifications for creating a new recipe for Mi
 
 ```jsonc
 {
+  "type": "compactcrafting:miniaturization",
   "version": 1,
-
   "layers": [ ],
-
   "catalyst": { },
-
   "components": { },
-
   "outputs": [ ]
 }
 ```
@@ -23,7 +20,7 @@ This property is an array of layer definitions. See [the layer specs page](Recip
 Example layer definition, using the [filled](Filled-Layer-Specification) layer type:
 ```jsonc
 {
-  "type": "filled",
+  "type": "compactcrafting:filled",
   "component": "C"
 }
 ```
