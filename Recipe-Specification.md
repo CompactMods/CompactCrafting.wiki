@@ -38,16 +38,13 @@ This property is a JSON representation of the catalyst itemstack. It currently t
 ```
 
 ## Components
-Components are a mapping of blocks in a layer definition to what states they are in-world. These are standard blockstates and are interpreted by the vanilla blockstate loader. See an example below, which specifies the `C` and `D` components:
+Components are a means of specifying *something* inside a recipe. The most common component is the `block` component, which specifies information on how to match a block in the recipe. See an example below:
 
 ```jsonc
 "components": {
   "C": {
-    "Name": "minecraft:coal_block"
-  },
-
-  "D": {
-    "Name": "minecraft:diamond_block"
+    "type": "compactcrafting:block",
+    "block": "minecraft:coal_block"
   }
 }
 ```
