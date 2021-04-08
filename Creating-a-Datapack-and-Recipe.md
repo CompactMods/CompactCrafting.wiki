@@ -9,7 +9,7 @@ Datapacks are Minecraft's way to add and remove data and features from the game 
 
 The file structure should look like this when you're done:
 
-![](https://i.imgur.com/74evivx.png)
+![](https://i.imgur.com/24YUn8d.png)
 
 ### pack.mcmeta
 *(From [Minecraft Wiki](https://minecraft.fandom.com/wiki/Data_Pack#pack.mcmeta))*
