@@ -3,7 +3,7 @@ The following page goes over the specifications for creating a new recipe for Mi
 ```jsonc
 {
   "type": "compactcrafting:miniaturization",
-  "version": 1,
+  [["recipeSize": 0,]]
   "layers": [ ],
   "catalyst": { },
   "components": { },
@@ -11,8 +11,11 @@ The following page goes over the specifications for creating a new recipe for Mi
 }
 ```
 
-## Version
-Versions are required, in integer format. The current spec calls for version `1`.
+## Type
+This must be set to `compactcrafting:miniaturization` for the recipe system to pick up the recipe.
+
+## Recipe Size (recipeSize)
+If you specify a recipe that has no fixed-size layers (such as a `mixed` layer), then you need to tell the recipe system how large the recipe is. It's recommended to use an odd number, to match the field sizes (ie 3, 5, 7, etc). If you have a layer with a fixed size, you do not have to specify this property.
 
 ## Layers
 This property is an array of layer definitions. See [the layer specs page](Recipe-Layer-Specification) for more information on how to define layers.
