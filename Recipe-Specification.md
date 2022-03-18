@@ -1,9 +1,9 @@
 The following page goes over the specifications for creating a new recipe for Miniaturization crafting. Here is a basic template:
 
-```jsonc
+```json
 {
   "type": "compactcrafting:miniaturization",
-  [["recipeSize": 0,]]
+  "recipeSize": 0,
   "layers": [ ],
   "catalyst": { },
   "components": { },
