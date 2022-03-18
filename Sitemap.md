@@ -1,1 +1,1 @@
-* <a href="/docs/CompactCrafting/Recipe-Specification">Recipe Spec</a>
+* [Recipe Spec](https://compactmods.dev/docs/CompactCrafting/Recipe-Specification)
