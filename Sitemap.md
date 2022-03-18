@@ -1,1 +1,1 @@
-* [Recipe Spec](https://compactmods.dev/docs/CompactCrafting/Recipe-Specification)
+* [Recipe-Specification]
