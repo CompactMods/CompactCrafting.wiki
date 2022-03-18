@@ -1,1 +1,1 @@
-* [[/docs/CompactCrafting/Recipe-Specification]]
+* [Recipe Spec](/docs/CompactCrafting/Recipe-Specification)
