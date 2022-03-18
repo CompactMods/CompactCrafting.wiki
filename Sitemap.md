@@ -1,0 +1,1 @@
+* [/docs/CompactCrafting/Recipe-Specification]
